@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Departamento de Logística - Inventario</title>
+</head>
+<body>
+
+    <header>
+        <h1>Departamento de Logística</h1>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="cordinacio.html">Coordinación de Escenario</a></li>
+                <li><a href="personal.html">RRHH</a></li>
+                <li><a href="seguretat.html">Seguridad</a></li>
+                <li><a href="inventari.html">Logística</a></li>
+                <li><a href="entrades.html">Atención al cliente / Ticketing</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Primera sección: Estado Actual -->
+        <section>
+            <h2>Estado Actual</h2>
+            <p>Consulta el stock actual disponible de bebidas y comida en el departamento.</p>
+            <table>
+                <thead>
+                    <tr>
+                       <tr>
+                        <th>Producto <span>&#9650;&#9660;</span></th>
+                        <th>Foto <span>&#9650;&#9660;</span></th>
+                        <th>Cantidad <span>&#9650;&#9660;</span></th>
+                        <th>Precio Unitario <span>&#9650;&#9660;</span></th>
+                    </tr>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Agua Mineral 0.5L</td>
+                        <td><img src="../img/Aqua-deus.jpg" alt="Agua" width="50" height="50"></td>
+                        <td>150</td>
+                        <td>0,60 €</td>
+                    </tr>
+                    <tr>
+                        <td>Zumo de Naranja</td>
+                        <td><img src="../img/Zumo-naranja.jpg" alt="Zumo" width="50" height="50"></td>
+                        <td>80</td>
+                        <td>1,20 €</td>
+                    </tr>
+                    <tr>
+                        <td>Refresco de Cola</td>
+                        <td><img src="../img/Refresco-cola.jpg" alt="Cola" width="50" height="50"></td>
+                        <td>120</td>
+                        <td>1,00 €</td>
+                    </tr>
+                    <tr>
+                        <td>Croissant de Chocolate</td>
+                        <td><img src="../img/Croissant-chocolate.jpg" alt="Croissant" width="50" height="50"></td>
+                        <td>45</td>
+                        <td>1,40 €</td>
+                    </tr>
+                    <tr>
+                        <td>Ensalada César</td>
+                        <td><img src="../img/Ensalada-cesar.jpg" alt="Ensalada" width="50" height="50"></td>
+                        <td>30</td>
+                        <td>2,50 €</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <!-- Fusiona las 3 primeras columnas (Producto, Foto, Cantidad) -->
+                        <td colspan="3">Valor total de l'inventari</td>
+                        <td>427,50 €</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+
+        <hr>
+
+        <!-- Segunda sección: Gestión -->
+        <section>
+            <h2>Gestión</h2>
+            <p>Formulario para la realización de pedidos de nuevo material a proveedor.</p>
+            <form action="#" method="POST">
+                <fieldset>
+                    <legend>Pedido a Proveedor</legend>
+
+                    <div>
+                        <label for="cataleg">Enlace al catálogo:</label><br>
+                        <input type="url" id="cataleg" name="cataleg" placeholder="https://www.ejemplo.com/producto" required>
+                    </div>
+                    <br>
+
+                    <div>
+                        <label for="quantitat">Cantidad necesaria (10 - 500):</label><br>
+                        <input type="number" id="quantitat" name="quantitat" min="10" max="500" value="50" required>
+                    </div>
+                    <br>
+
+                    <div>
+                        <label for="data_limit">Fecha límite de entrega:</label><br>
+                        <input type="date" id="data_limit" name="data_limit" required>
+                    </div>
+                    <br>
+
+                    <div>
+                        <input type="checkbox" id="condicions" name="condicions" required>
+                        <label for="condicions">Acepto las condiciones de compra</label>
+                    </div>
+                    <br>
+
+                    <div>
+                        <button type="submit">Enviar Pedido</button>
+                    </div>
+                </fieldset>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Departamento de Logística. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>

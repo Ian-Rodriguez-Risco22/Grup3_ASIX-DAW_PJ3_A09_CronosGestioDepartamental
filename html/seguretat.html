@@ -1,0 +1,205 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Departamento de Seguridad</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <h1>Departamento de Seguridad - Hugo</h1>
+    </header>
+
+     <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="cordinacio.html">Coordinación de Escenario</a></li>
+                <li><a href="personal.html">RRHH</a></li>
+                <li><a href="seguretat.html">Seguridad</a></li>
+                <li><a href="inventari.html">Logística</a></li>
+                <li><a href="entrades.html">Atención al cliente / Ticketing</a></li>
+            </ul>
+
+    <main>
+
+        <section>
+            <h2>Registro de Accesos y Zonas</h2>
+
+            <p>Registro de las personas que entran en las zonas restringidas.</p>
+
+            <table border="1">
+                <tr>
+                    <th>Zona Restringida<span>&#9650;&#9660;</span></th>
+                    <th>Punto de Acceso<span>&#9650;&#9660;</span></th>
+                    <th>Hora de Lectura<span>&#9650;&#9660;</span></th>
+                    <th>Nombre del Visitante<span>&#9650;&#9660;</span></th>
+                    <th>Tipo de Acreditación<span>&#9650;&#9660;</span></th>
+                    <th>Resultado Validación<span>&#9650;&#9660;</span></th>
+                </tr>
+
+                <tr>
+                    <td rowspan="4">Zona VIP</td>
+                    <td>Puerta Norte</td>
+                    <td>20:15</td>
+                    <td>Laura Martínez</td>
+                    <td>VIP</td>
+                    <td><i class="fa-solid fa-check"></i> Autorizado</td>
+                </tr>
+
+                <tr>
+                    <td>Puerta Sur</td>
+                    <td>20:30</td>
+                    <td>Carlos Sánchez</td>
+                    <td>Prensa</td>
+                    <td><i class="fa-solid fa-xmark"></i> Denegado</td>
+                </tr>
+
+                <tr>
+                    <td>Entrada Principal</td>
+                    <td>21:00</td>
+                    <td>Marta López</td>
+                    <td>VIP</td>
+                    <td><i class="fa-solid fa-check"></i> Autorizado</td>
+                </tr>
+
+                <tr>
+                    <td>Puerta Norte</td>
+                    <td>21:30</td>
+                    <td>David Romero</td>
+                    <td>VIP</td>
+                    <td><i class="fa-solid fa-clock"></i> Caducado</td>
+                </tr>
+
+                <tr>
+                    <td rowspan="3">Backstage</td>
+                    <td>Escaleras A</td>
+                    <td>20:45</td>
+                    <td>Javier García</td>
+                    <td>Artista</td>
+                    <td><i class="fa-solid fa-check"></i> Autorizado</td>
+                </tr>
+
+                <tr>
+                    <td>Puerta Técnica</td>
+                    <td>21:10</td>
+                    <td>Paula Fernández</td>
+                    <td>Staff</td>
+                    <td><i class="fa-solid fa-xmark"></i> Denegado</td>
+                </tr>
+
+                <tr>
+                    <td>Escaleras B</td>
+                    <td>21:55</td>
+                    <td>Álvaro Torres</td>
+                    <td>Artista</td>
+                    <td><i class="fa-solid fa-check"></i> Autorizado</td>
+                </tr>
+
+                <tr>
+                    <td rowspan="3">Camerinos</td>
+                    <td>Ascensor 3</td>
+                    <td>22:00</td>
+                    <td>Sofía Pérez</td>
+                    <td>Artista</td>
+                    <td><i class="fa-solid fa-check"></i> Autorizado</td>
+                </tr>
+
+                <tr>
+                    <td>Puerta Este</td>
+                    <td>22:20</td>
+                    <td>Daniel Ruiz</td>
+                    <td>Prensa</td>
+                    <td><i class="fa-solid fa-clock"></i> Caducado</td>
+                </tr>
+
+                <tr>
+                    <td>Ascensor 3</td>
+                    <td>22:45</td>
+                    <td>Andrea Molina</td>
+                    <td>VIP</td>
+                    <td><i class="fa-solid fa-check"></i> Autorizado</td>
+                </tr>
+            </table>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>Solicitud de Pase VIP</h2>
+
+            <p>Formulario para autorizar la entrada de invitados especiales.</p>
+
+            <form action="#" method="post">
+
+                <fieldset>
+                    <legend>Datos del invitado</legend>
+
+                    <label for="codigo">Código de autorización:</label>
+                    <input type="password" id="codigo" name="codigo"
+                    maxlength="8" pattern="[0-9]{8}" required>
+
+                    <br><br>
+
+                    <label for="email">Email del invitado:</label>
+                    <input type="email" id="email" name="email"
+                    placeholder="ejemplo@gmail.com" required>
+
+                </fieldset>
+
+                <br>
+
+                <fieldset>
+                    <legend>Permisos de acceso</legend>
+
+                    <p>Zonas permitidas:</p>
+
+                    <input type="checkbox" id="camerinos" name="zonas[]" value="Camerinos">
+                    <label for="camerinos">Camerinos</label>
+
+                    <br>
+
+                    <input type="checkbox" id="escenario" name="zonas[]" value="Escenario">
+                    <label for="escenario">Escenario</label>
+
+                    <br>
+
+                    <input type="checkbox" id="vip" name="zonas[]" value="Zona VIP">
+                    <label for="vip">Zona VIP</label>
+
+                    <br>
+
+                    <input type="checkbox" id="prensa" name="zonas[]" value="Prensa">
+                    <label for="prensa">Prensa</label>
+
+                    <br><br>
+
+                    <label for="color">Color de la pulsera:</label>
+
+                    <select id="color" name="color" required>
+                        <option value="">Selecciona un color</option>
+                        <option value="Rojo">Rojo</option>
+                        <option value="Azul">Azul</option>
+                        <option value="Verde">Verde</option>
+                        <option value="Amarillo">Amarillo</option>
+                        <option value="Negro">Negro</option>
+                    </select>
+
+                </fieldset>
+
+                <br>
+
+                <input type="submit" value="Solicitar Pase VIP">
+                <input type="reset" value="Limpiar">
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Cronos Staff Portal - Departamento de Seguridad</p>
+    </footer>
+
+</body>
+</html>

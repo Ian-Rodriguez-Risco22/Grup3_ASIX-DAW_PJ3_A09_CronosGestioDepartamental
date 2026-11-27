@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Departamento de coordinación - David</title>
+</head>
+<body>
+    <header>
+        <h1>Departamento de coordinación - David</h1>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="cordinacio.html">Coordinación de Escenario</a></li>
+                <li><a href="personal.html">RRHH</a></li>
+                <li><a href="seguretat.html">Seguridad</a></li>
+                <li><a href="inventari.html">Logística</a></li>
+                <li><a href="entrades.html">Atención al cliente / Ticketing</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section id="horarios">
+        <h2>Horarios del Sábado</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Hora<span>&#9650;&#9660;</span></th>
+                    <th>Escenario<span>&#9650;&#9660;</span></th>
+                    <th>Artista<span>&#9650;&#9660;</span></th>
+                    <th>Técnico encargado<span>&#9650;&#9660;</span></th>
+                    <th>Escenario Alternativo<span>&#9650;&#9660;</span></th>
+                    <th>Prioridad y Descripción<span>&#9650;&#9660;</span></th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>16:00 - 17:00</td>
+                    <td>Escenario Inferno</td>
+                    <td rowspan="2">Quevedo</td>
+                    <td>Daniel de Santos</td>
+                    <td>Escenario Paradise</td>
+                    <td>Alta - Fallo del sistema de sonido.</td>
+                </tr>
+
+                <tr>
+                    <td>17:00 - 18:00</td>
+                    <td>Escenario Inferno</td>
+                    <td>Daniel de Santos</td>
+                    <td>Escenario Paradise</td>
+                    <td>Alta - Revisión de conexiones.</td>
+                </tr>
+
+                <tr>
+                    <td>18:00 - 19:00</td>
+                    <td>Escenario Olé</td>
+                    <td rowspan="2">Aitana</td>
+                    <td>Luna</td>
+                    <td>Escenario Galaxy</td>
+                    <td>Media - Problema de iluminación.</td>
+                </tr>
+
+                <tr>
+                    <td>19:00 - 20:00</td>
+                    <td>Escenario Olé</td>
+                    <td>Luna</td>
+                    <td>Escenario Galaxy</td>
+                    <td>Media - Revisión de los focos.</td>
+                </tr>
+
+                <tr>
+                    <td>20:00 - 21:00</td>
+                    <td>Escenario Inferno</td>
+                    <td rowspan="2">Rosalía</td>
+                    <td>Laia</td>
+                    <td>Escenario Paradise</td>
+                    <td>Alta - Problemas estructurales.</td>
+                </tr>
+
+                <tr>
+                    <td>21:00 - 22:00</td>
+                    <td>Escenario Inferno</td>
+                    <td>Laia</td>
+                    <td>Escenario Paradise</td>
+                    <td>Alta - Revisión de la estructura.</td>
+                </tr>
+
+                <tr>
+                    <td>22:00 - 23:00</td>
+                    <td>Escenario Olé</td>
+                    <td>Ado</td>
+                    <td>Agnés Plans</td>
+                    <td>Escenario Galaxy</td>
+                    <td>Baja - Cableado desordenado.</td>
+                </tr>
+
+                <tr>
+                    <td>23:00 - 00:00</td>
+                    <td>Escenario Paradise</td>
+                    <td>Estopa</td>
+                    <td>Daniel de Santos</td>
+                    <td>Escenario Inferno</td>
+                    <td>Media - Revisión del sonido.</td>
+                </tr>
+
+                <tr>
+                    <td>00:00 - 01:00</td>
+                    <td>Escenario Galaxy</td>
+                    <td>Morad</td>
+                    <td>Luna</td>
+                    <td>Escenario Olé</td>
+                    <td>Baja - Problema de cableado.</td>
+                </tr>
+
+                <tr>
+                    <td>01:00 - 02:00</td>
+                    <td>Escenario Inferno</td>
+                    <td>Duki</td>
+                    <td>Laia</td>
+                    <td>Escenario Paradise</td>
+                    <td>Media - Revisión técnica general.</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+    <section id="incidencias">
+        <h2>Reportar nueva incidencia técnica</h2>
+
+        <form action="#" method="post">
+
+            <label for="hora">Hora:</label>
+            <input type="time" id="hora" name="hora" required>
+
+            <label for="escenario">Escenario afectado:</label>
+            <select id="escenario" name="escenario" required>
+                <option value="">Selecciona un escenario</option>
+                <option>Escenario Inferno</option>
+                <option>Escenario Paradise</option>
+                <option>Escenario Olé</option>
+                <option>Escenario Galaxy</option>
+            </select>
+
+            <label for="artista">Artista:</label>
+            <input type="text" id="artista" name="artista"
+                placeholder="Nombre del artista" required>
+
+            <label for="alternativo">Escenario alternativo:</label>
+            <select id="alternativo" name="alternativo" required>
+                <option value="">Selecciona un escenario</option>
+                <option>Escenario Inferno</option>
+                <option>Escenario Paradise</option>
+                <option>Escenario Olé</option>
+                <option>Escenario Galaxy</option>
+            </select>
+
+            <fieldset>
+                <legend>Elementos afectados:</legend>
+
+                <label>
+                    <input type="checkbox" name="elementos[]" value="Sonido">
+                    Sonido
+                </label>
+
+                <label>
+                    <input type="checkbox" name="elementos[]" value="Iluminación">
+                    Iluminación
+                </label>
+
+                <label>
+                    <input type="checkbox" name="elementos[]" value="Estructura">
+                    Estructura
+                </label>
+
+                <label>
+                    <input type="checkbox" name="elementos[]" value="Cableado">
+                    Cableado
+                </label>
+            </fieldset>
+
+            <label for="tecnico">Técnico encargado/a:</label>
+            <input type="text" id="tecnico" name="tecnico"
+                placeholder="Asigna la incidencia a un técnico"
+                required><br>
+
+            <label for="prioridad">Nivel de prioridad:</label>
+            <select id="prioridad" name="prioridad" required>
+                <option value="">Selecciona la prioridad</option>
+                <option>Alta</option>
+                <option>Media</option>
+                <option>Baja</option>
+            </select>
+
+            <label for="descripcion">Descripción del problema:</label>
+            <textarea id="descripcion" name="descripcion"
+                    rows="6"
+                    placeholder="Explica detalladamente cuál es el problema..."
+                    required></textarea><br><br><br>
+
+            <button type="submit">Enviar incidencia</button>
+            <button type="reset">Borrar formulario</button>
+
+        </form>
+    </section>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Atención al Cliente / Ticketing</title>
+</head>
+<body>
+
+<header>
+  <h1>Atención al Cliente / Ticketing - UNIXKINGS</h1>
+  <nav>
+    <ul>
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="cordinacio.html">Coordinación de Escenario</a></li>
+      <li><a href="personal.html">RRHH</a></li>
+      <li><a href="seguretat.html">Seguridad</a></li>
+      <li><a href="inventari.html">Logística</a></li>
+      <li><a href="entrades.html">Atención al cliente / Ticketing</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section>
+    <h2>Resumen de Ventas por Tipo</h2>
+    <table border="1">
+      <thead>
+        <tr>
+          <th colspan="6">Datos Económicos</th>
+        </tr>
+        <tr>
+          <th>ID Transacción <span>&#9650;&#9660;</span></th>
+          <th>Hora <span>&#9650;&#9660;</span></th>
+          <th>Canal de Venta <span>&#9650;&#9660;</span></th>
+          <th>Tipo de Entrada <span>&#9650;&#9660;</span></th>
+          <th>Método de Pago <span>&#9650;&#9660;</span></th>
+          <th>Importe Final <span>&#9650;&#9660;</span></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>A001</td><td>18:00</td><td>Web</td><td>General</td><td>Tarjeta</td><td>50€</td></tr>
+        <tr><td>A002</td><td>18:15</td><td>App</td><td>VIP</td><td>PayPal</td><td>120€</td></tr>
+        <tr><td>A003</td><td>18:30</td><td>Taquilla</td><td>Early Bird</td><td>Efectivo</td><td>35€</td></tr>
+        <tr><td>A004</td><td>18:45</td><td>Web</td><td>General</td><td>Tarjeta</td><td>50€</td></tr>
+        <tr><td>A005</td><td>19:00</td><td>App</td><td>General</td><td>PayPal</td><td>50€</td></tr>
+        <tr><td>A006</td><td>19:15</td><td>Web</td><td>VIP</td><td>Efectivo</td><td>120€</td></tr>
+        <tr><td>A007</td><td>19:30</td><td>Taquilla</td><td>Early Bird</td><td>Tarjeta</td><td>35€</td></tr>
+        <tr><td>A008</td><td>19:45</td><td>Web</td><td>General</td><td>PayPal</td><td>50€</td></tr>
+        <tr><td>A009</td><td>20:00</td><td>App</td><td>VIP</td><td>Tarjeta</td><td>120€</td></tr>
+        <tr><td>A010</td><td>20:15</td><td>Taquilla</td><td>General</td><td>Efectivo</td><td>50€</td></tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td colspan="5">Total:</td>
+          <td>680€</td>
+        </tr>
+      </tfoot>
+    </table>
+  </section>
+
+  <hr>
+
+  <section>
+    <h2>Reclamación de Usuario</h2>
+    <form action="#" method="post">
+      <fieldset>
+        <legend>Datos del cliente</legend>
+        <label for="pedido">Número de pedido:</label>
+        <input type="text" id="pedido" name="pedido" maxlength="10" pattern="[0-9]+" required>
+        <br>
+        <label for="fecha">Fecha de compra:</label>
+        <input type="date" id="fecha" name="fecha">
+        <br>
+        <label for="correo">Correo de respuesta:</label>
+        <input type="email" id="correo" name="correo" placeholder="nomClient@correo.com">
+      </fieldset>
+
+      <fieldset>
+        <legend>Reclamación</legend>
+        <label for="mensaje">Descripción:</label>
+        <textarea id="mensaje" name="mensaje" rows="3" cols="25"></textarea>
+      </fieldset>
+
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+</main>
+
+</body>
+</html>
